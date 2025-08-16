@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK6 | Tailwind</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <nav class="flex justify-between p-3 px-20 border bg-[#344d18] text-[#FFFF00] font-semibold fixed w-full"
+            style="z-index: 999;">
+            <img class="w-20"
+                src="https://static.vecteezy.com/system/resources/thumbnails/024/553/534/small_2x/lion-head-logo-mascot-wildlife-animal-illustration-generative-ai-png.png"
+                alt="">
+            <ul class="flex gap-10 items-center ">
+                <li class="hover:text-blue-800 transition-all duration-500"><a href="#">Home</a></li>
+                <li class="hover:text-blue-800 transition-all duration-500""><a href="#">About Us</a></li>
+                <li class="hover:text-blue-800 transition-all duration-500""><a href="#">Services</a></li>
+                <li class="hover:text-blue-800 transition-all duration-500""><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- home -->
+        <section
+            class="min-h-screen w-full flex flex-col justify-center items-center bg-black text-white gap-4 bg-[url('https://wowslider.com/sliders/demo-93/data1/images/sunset.jpg')] bg-cover">
+            <p class="flex gap-5 underline">
+                <span><i class="fa-regular fa-calendar" style="color: #ffffff;"></i> October 11, 2019</span> <span><i
+                        class="fa-solid fa-pen" style="color: #ffffff;"></i>By Alisa Michaels</span>
+            </p>
+            <h1 class="text-5xl font-bold">CLIMBING IN THE SWISS ALPS</h1>
+            <p class="max-w-[600px] text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam,
+                deleniti fugiat? Neque consectetur labore voluptatem temporibus odio, quia rem eum optio facere? Fugit
+                omnis nulla sit commodi eius quaerat necessitatibus!</p>
+            <a class="border p-3 rounded bg-green-600 hover:bg-[#14a45c]" href="#">READ MORE &#8599;</a>
+        </section>
+        <!-- below head -->
+        <section class="w-full min-h-screen flex flex-col items-center justify-center gap-5 px-14">
+            <div class="text-center">
+                <p>Lorem, ipsum dolor</p>
+                <h2 class="text-5xl font-bold">TRAVEL ESSENTIAL <span class="text-green-600">TIPS</span></h2>
+            </div>
+            <div class="flex w-full p-5 items-center">
+                <div class="w-1/2 p-5">
+                    <img class="bg-cover"
+                        src="https://wanderland.qodeinteractive.com/wp-content/uploads/2019/10/blog-post-img-01.jpg"
+                        alt="">
+                </div>
+                <div class="p-5">
+                    <h2 class="font-bold text-3xl">MOVING THROUNG: THE EVERYTHING <br>URBAN JUNGLE OF YOUR CITY</h2>
+                    <P>Lorem ipsum dolor sit amet, consectetur adipisicing elit,<br> sed do eiusmod tempor incididu nt
+                        ut labore et dolore <br> magna aliqua. Ut enim. ad minim veniam </P>
+                    <a class="border p-3 rounded bg-green-600 hover:bg-[#14a45c] absolute" href="#">READ MORE
+                        &#8599;</a>
+                </div>
+            </div>
+            <div class="flex w-full p-5 items-center">
+                <div class="p-5">
+                    <h2 class="font-bold text-3xl">TOP HIKING TRAILS IN THE PERUVIAN <br> AMAZON RAIN FOREST</h2>
+                    <P>Lorem ipsum dolor sit amet, consectetur adipisicing elit,<br> sed do eiusmod tempor incididu nt
+                        ut labore et dolore <br> magna aliqua. Ut enim. ad minim veniam </P>
+                    <a class="border p-3 rounded bg-green-600 hover:bg-[#14a45c] absolute" href="#">READ MORE
+                        &#8599;</a>
+                </div>
+                <div class="w-1/2 p-5">
+                    <img class="bg-cover"
+                        src="https://wanderland.qodeinteractive.com/wp-content/uploads/2019/10/blog-post-img-02.jpg"
+                        alt="">
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer>
+        <div class="border w-full bg-[#242625] text-white min-h-[300px] px-10 flex">
+            <div>
+                <img class="mt-14" src="https://wanderland.qodeinteractive.com/wp-content/uploads/2019/12/logo-footer.png" width="100px" alt="">
+                <h2 class="text-2xl py-5">ABOUT THE BLOG</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit totam, laudantium id ex rem ea nam placeat velit tempore voluptas iusto molestias libero! Eius voluptatibus modi, incidunt nihil dolore repellendus?</p>
+            </div>
+            <div>
+                <img class="mt-14" src="https://wanderland.qodeinteractive.com/wp-content/uploads/2019/12/logo-footer.png" width="100px" alt="">
+                <h2 class="text-2xl py-5">ABOUT THE BLOG</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit totam, laudantium id ex rem ea nam placeat velit tempore voluptas iusto molestias libero! Eius voluptatibus modi, incidunt nihil dolore repellendus?</p>
+            </div>
+            <div>
+                <img class="mt-14" src="https://wanderland.qodeinteractive.com/wp-content/uploads/2019/12/logo-footer.png" width="100px" alt="">
+                <h2 class="text-2xl py-5">ABOUT THE BLOG</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit totam, laudantium id ex rem ea nam placeat velit tempore voluptas iusto molestias libero! Eius voluptatibus modi, incidunt nihil dolore repellendus?</p>
+            </div>
+            
+            
+        </div>
+        <div class="bg-black text-white flex justify-center">
+            <p>&copy; 2025 Qode Interactive, All Rights Reserved</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
